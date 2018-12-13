@@ -1,4 +1,6 @@
-# Welcome to the ParallaxWebsite wiki!
+**### A simple page with ParallaxEffect.**
 
-The Page will look like some thing like this.
-<h1>Mahesh</h1>
+Attempt to create that effect using CSS and JS along with HTML.
+
+Icode4passion.
+
